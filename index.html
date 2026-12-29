@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATHENA Toolkit 2.0 | Diagnóstico, manutenção e recuperação</title>
+  <meta name="description" content="Conheça o ATHENA Toolkit 2.0, uma central técnica portátil com 73 ações, 9 ambientes de boot, diagnóstico, backup verificado e assistente de recuperação.">
+  <meta name="theme-color" content="#070D15">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lorderon34.github.io/athena-toolkit/">
+  <link rel="canonical" href="https://lorderon34.github.io/athena-toolkit/">
+  <meta property="og:title" content="ATHENA Toolkit 2.0 — Central técnica portátil">
+  <meta property="og:description" content="Diagnóstico, recuperação e manutenção com controle. Documentação dos recursos, menu de boot, guia de uso e limites da validação.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="ATHENA Toolkit, início">
+        <img src="assets/favicon.svg" width="40" height="40" alt="">
+        <span><strong>ATHENA</strong><small>TOOLKIT 2.0</small></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#boot">Menu de boot</a>
+        <a href="#primeiros-passos">Guia de uso</a>
+        <a href="#validacao">Validação</a>
+        <a href="#links">Links oficiais</a>
+      </nav>
+      <a class="header-cta" href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero shell" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> PROJETO DE MANUTENÇÃO • EDIÇÃO 2.0</p>
+        <h1 id="hero-title">Diagnosticar.<br>Recuperar.<br><span>Reparar com controle.</span></h1>
+        <p class="lead">Uma central técnica portátil para diagnosticar PCs, preservar arquivos e apoiar a manutenção do Windows, dentro do sistema ou diretamente pelo pendrive.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#primeiros-passos">Começar pelo guia <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="#boot">Explorar menu de boot</a>
+        </div>
+        <p class="fine-print">Documentação pública do projeto. Nenhum instalador ou arquivo ISO é hospedado aqui; consulte os <a href="#links">downloads oficiais</a>.</p>
+      </div>
+      <figure class="hero-visual">
+        <div class="frame-header"><span><i></i><i></i><i></i></span><span>CENTRAL TÉCNICA / ASSISTENTE</span><span>2.0</span></div>
+        <a href="assets/assistente.png" aria-label="Abrir captura do assistente em tamanho completo"><img src="assets/assistente.png" width="1280" height="850" alt="Tela do painel ATHENA em modo avançado, com os quatro cartões de orientação: PC lento, Windows não inicia, sem internet e recuperar arquivos."></a>
+        <figcaption><span class="capture-dot" aria-hidden="true"></span> Captura real da interface em modo avançado. <span class="caption-link">Clique para ampliar <span aria-hidden="true">↗</span></span></figcaption>
+      </figure>
+      <div class="stats" aria-label="Resumo do Toolkit">
+        <div><strong>73</strong><span>Ações no painel</span></div>
+        <div><strong>09</strong><span>Ambientes de boot</span></div>
+        <div><strong>04</strong><span>Guias por sintomas</span></div>
+        <div><strong>11</strong><span>Pacotes extras</span></div>
+      </div>
+    </section>
+    <div class="trust-strip">
+      <div class="shell trust-inner"><span><b aria-hidden="true">◆</b> Leitura local sob demanda</span><span><b aria-hidden="true">◆</b> Confirmação antes das ações de risco</span><span><b aria-hidden="true">◆</b> Verificação SHA-256</span><span><b aria-hidden="true">◆</b> Site sem rastreadores</span></div>
+    </div>
+
+    <section class="section shell" id="recursos" aria-labelledby="features-title">
+      <div class="section-head">
+        <p class="eyebrow">01 / CENTRAL TÉCNICA</p>
+        <h2 id="features-title">Menos ferramentas dispersas.<br><span>Mais clareza na próxima ação.</span></h2>
+        <p>O painel reúne utilitários e fluxos de trabalho locais, com indicações de risco, evidências e recomendações. Ele não executa reparos automaticamente.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card"><span class="feature-code">01 / SAÚDE</span><h3>Dashboard inteligente</h3><p>CPU, GPU, RAM, alertas de armazenamento, drivers e eventos. O diagnóstico completo gera relatórios HTML e JSON com evidências e próximas ações.</p><span class="badge">Leitura sob demanda</span></article>
+        <article class="card"><span class="feature-code">02 / DADOS</span><h3>Backup inteligente</h3><p>Sugere pastas conhecidas, saves e configurações; calcula espaço, elimina sobreposições, exige seleção e confirmação. Cada arquivo copiado é conferido por SHA-256.</p><span class="badge">Destino independente</span></article>
+        <article class="card"><span class="feature-code">03 / ORIENTAÇÃO</span><h3>Assistente por sintomas</h3><p>Quatro trilhas com instruções e atalhos para investigar lentidão, falhas no boot, rede e recuperação de arquivos sem iniciar uma intervenção automática.</p><span class="badge">Decisão do operador</span></article>
+        <article class="card"><span class="feature-code">04 / OPERAÇÕES</span><h3>Progresso verificável</h3><p>Tempo real de execução, etapas e contadores somente quando conhecidos. O fim de um processo externo, mesmo com código zero, não prova que um reparo foi bem-sucedido.</p><span class="badge">Sem percentuais inventados</span></article>
+        <article class="card"><span class="feature-code">05 / HISTÓRICO</span><h3>Antes e depois</h3><p>Relatórios comparáveis mostram contagens por estado, com data e categoria. Servem para acompanhar mudanças; não certificam estabilidade nem comprovam causa e efeito.</p><span class="badge">Relatórios locais</span></article>
+        <article class="card"><span class="feature-code">06 / NAVEGAÇÃO</span><h3>Iniciante ou avançado</h3><p>Sete páginas essenciais no modo iniciante. Doze páginas no avançado, que preserva todas as 73 ações. Pesquisa, favoritos e painel clássico continuam disponíveis.</p><span class="badge">Sem perder recursos</span></article>
+      </div>
+      <div class="note">
+        <strong>Checklist pós-instalação:</strong> verifica indicadores de drivers, licença, rede, reinícios, histórico do Windows Update e sinais do AtlasOS. Atualizações online e conclusão no gerenciador precisam de verificação própria.
+      </div>
+    </section>
+
+    <section class="section shell" id="assistente" aria-labelledby="assistant-title">
+      <div class="section-head"><p class="eyebrow">02 / FLUXO GUIADO</p><h2 id="assistant-title">Comece pelo sintoma.</h2><p>Escolha a situação para consultar uma sequência segura de investigação. Siga apenas as etapas adequadas ao seu caso.</p></div>
+      <div class="assistant-grid">
+        <div class="accordion">
+          <details open><summary><span class="step-icon">01</span><span><strong>PC lento ou travando</strong><small>Investigue antes de alterar</small></span></summary><ol><li>Faça o diagnóstico completo e examine alertas de saúde.</li><li>Localize consumo de espaço e programas em segundo plano.</li><li>Se o hardware estiver estável, capture uma amostra de desempenho durante o sintoma.</li><li>Revise processos de inicialização sem desativar itens indiscriminadamente.</li></ol></details>
+          <details><summary><span class="step-icon">02</span><span><strong>Windows não inicia</strong><small>Preserve dados antes do boot</small></span></summary><ol><li>Inicie pelo pendrive e escolha o ATHENA Rescue OS, opção 01, ou Hiren's BootCD PE, opção 03.</li><li>Confira as unidades e copie os arquivos para outro dispositivo saudável.</li><li>Só após validar o backup, escolha recuperação de inicialização. Não formate apenas para corrigir o boot.</li></ol></details>
+          <details><summary><span class="step-icon">03</span><span><strong>Sem internet</strong><small>Confirme adaptador, gateway e DNS</small></span></summary><ol><li>Verifique cabo, Wi-Fi e adaptadores; veja erros de dispositivo.</li><li>Consulte a configuração de rede. Testes DNS e HTTPS precisam de conexão.</li><li>Compare drivers compatíveis; mantenha as proteções do sistema.</li><li>Redefinições só devem ser feitas após preservar configurações e entender o impacto.</li></ol></details>
+          <details><summary><span class="step-icon">04</span><span><strong>Recuperar arquivos</strong><small>Não grave no disco de origem</small></span></summary><ol><li>Pare de gravar na unidade suspeita e escolha outro disco saudável.</li><li>Confira os indicadores SMART. N/D significa leitura indisponível, não disco saudável.</li><li>Se houver falha física, priorize uma imagem com SystemRescue e trabalhe na cópia.</li><li>Para arquivos acessíveis, use backup inteligente; para arquivos perdidos, considere TestDisk ou PhotoRec, destinando a recuperação a outro disco.</li></ol></details>
+        </div>
+        <figure class="screenshot-card"><a href="assets/guia-recuperacao.png" aria-label="Ampliar captura do guia de recuperação"><img loading="lazy" src="assets/guia-recuperacao.png" width="1280" height="850" alt="Tela do assistente na trilha Recuperar arquivos, com quatro etapas, alertas de segurança e botões opcionais para abrir ferramentas."></a><figcaption>Um fluxo orientado prioriza a preservação dos arquivos e indica quando revisar uma ação.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="boot" aria-labelledby="boot-title">
+      <div class="section-head"><p class="eyebrow">03 / MENU DE INICIALIZAÇÃO</p><h2 id="boot-title">Nove ambientes, um pendrive.</h2><p>O menu Ventoy separa recuperação, instalação, backup, particionamento e testes. A primeira opção é a recuperação, sem instalação automática.</p></div>
+      <ol class="boot-list">
+        <li><span class="boot-number">01</span><div><span class="boot-tag rescue">RECUPERAR</span><h3>ATHENA Rescue OS</h3><p>Ambiente WinPE para examinar discos, navegar, copiar dados, carregar drivers e acessar opções de recuperação.</p></div></li>
+        <li><span class="boot-number">02</span><div><span class="boot-tag caution">INSTALAR</span><h3>Windows 11 Pro + preparação AtlasOS</h3><p>Instalador em português com preparação para o Atlas Manager. Exige licença válida, revisão de destino e etapas interativas posteriores.</p></div></li>
+        <li><span class="boot-number">03</span><div><span class="boot-tag">REPARAR</span><h3>Hiren's BootCD PE</h3><p>Ambiente independente de manutenção e diagnóstico; recursos seguem as licenças dos respectivos utilitários.</p></div></li>
+        <li><span class="boot-number">04</span><div><span class="boot-tag rescue">SALVAR DADOS</span><h3>SystemRescue</h3><p>Recuperação avançada de dados, imagem de disco defeituoso com ferramentas como GNU ddrescue e análise em outro armazenamento.</p></div></li>
+        <li><span class="boot-number">05</span><div><span class="boot-tag">BACKUP</span><h3>Rescuezilla</h3><p>Criação e restauração de imagens e clonagem de discos. Confira a origem e o destino cuidadosamente.</p></div></li>
+        <li><span class="boot-number">06</span><div><span class="boot-tag caution">PARTICIONAR</span><h3>GParted</h3><p>Gerenciamento de partições. Alterações exigem backup e confirmação do disco correto.</p></div></li>
+        <li><span class="boot-number">07</span><div><span class="boot-tag">NAVEGAR</span><h3>Linux Mint Xfce</h3><p>Ambiente Linux live para utilizar sem instalar, conforme necessidade e compatibilidade.</p></div></li>
+        <li><span class="boot-number">08</span><div><span class="boot-tag">TESTAR RAM</span><h3>Memtest86+</h3><p>Diagnóstico de memória RAM em ambiente independente do Windows.</p></div></li>
+        <li><span class="boot-number">09</span><div><span class="boot-tag">TESTAR RAM</span><h3>PassMark MemTest86 (UEFI)</h3><p>Alternativa de diagnóstico de memória em UEFI, conforme compatibilidade e termos do fabricante.</p></div></li>
+      </ol>
+      <aside class="warning"><div class="warning-icon" aria-hidden="true">!</div><div><strong>Atenção: instalação e particionamento podem apagar dados.</strong><p>Confira a identificação do disco, faça backup em outra unidade e valide a restauração antes de executar alterações. As letras dos volumes podem mudar em um ambiente de resgate.</p></div></aside>
+    </section>
+
+    <section class="section shell" id="primeiros-passos" aria-labelledby="guide-title">
+      <div class="section-head"><p class="eyebrow">04 / DOCUMENTAÇÃO PRÁTICA</p><h2 id="guide-title">Como usar o Toolkit.</h2><p>Esta página não fornece a distribuição ATHENA. O guia de preparação abaixo permite montar uma mídia multiboot independente com imagens oficiais; isso não recria a interface nem o Rescue OS próprios do projeto.</p></div>
+      <div class="prep-card card">
+        <div class="prep-head"><span class="feature-code">PRÉ-REQUISITOS / PREPARAÇÃO DO USB</span><h3>Prepare a mídia com segurança.</h3><p>Para um conjunto semelhante, use um pendrive dedicado com capacidade suficiente para as imagens escolhidas; 32 GB foi a referência do projeto, mas os tamanhos mudam. Mantenha margem de espaço e outro disco saudável para os backups. Confira UEFI, arquitetura e requisitos de cada sistema.</p></div>
+        <ol class="prep-steps">
+          <li><strong>Proteja o dispositivo.</strong> Faça backup de todos os arquivos do pendrive, valide a cópia e desconecte outros discos USB para reduzir o risco de escolher o destino errado.</li>
+          <li><strong>Obtenha versões oficiais.</strong> Use os <a href="#links">links dos fornecedores</a> para baixar Ventoy, ISOs e ferramentas que você tem direito de usar. Não recorra a imagens Windows modificadas de terceiros.</li>
+          <li><strong>Confira SHA-256.</strong> Compare os hashes dos arquivos com os valores e assinaturas publicados pelo respectivo fornecedor. Em uma mídia ATHENA já preparada, use a ação <b>Verificar o pendrive</b> para conferir o manifesto das duas partições.</li>
+          <li><strong>Prepare o Ventoy.</strong> Siga o <a href="https://www.ventoy.net/en/doc_start.html" rel="noopener noreferrer">manual oficial</a>: extraia a distribuição e execute <code>Ventoy2Disk.exe</code>. Confira modelo, capacidade e disco USB escolhido antes de instalar; a instalação inicial apaga a mídia. Se a mídia já contém Ventoy, consulte a operação de atualização em vez de reformatar e preserve o backup.</li>
+          <li><strong>Copie imagens compatíveis.</strong> Coloque as ISOs suportadas na partição de dados do Ventoy e teste cada opção de boot. Imagens com gravador próprio podem requerer procedimentos específicos ou USB separado. Não faça uma gravação Rufus, MemTest86 ou de outro utilitário por cima de todo o seu pendrive multiboot.</li>
+          <li><strong>Use recursos legítimos.</strong> Windows e AtlasOS têm requisitos próprios. Para construir seu próprio WinPE, utilize o Windows ADK e o complemento PE conforme a <a href="https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/download-winpe--windows-pe" rel="noopener noreferrer">documentação Microsoft</a>. O ATHENA Rescue OS personalizado e <code>INICIAR-ATHENA.cmd</code> não são oferecidos para download neste repositório.</li>
+        </ol>
+        <div class="hash-block"><strong>Exemplo de verificação manual no PowerShell</strong><pre><code>Get-FileHash -LiteralPath ".\arquivo.iso" -Algorithm SHA256</code></pre><p>Execute na pasta do arquivo baixado e substitua o nome pelo arquivo correto. Compare a sequência completa com o SHA-256 oficial da mesma versão. Se divergirem, não utilize o arquivo. <a href="https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/get-filehash" rel="noopener noreferrer">Documentação do comando ↗</a></p></div>
+      </div>
+      <p class="guide-intro">Já tem uma mídia ATHENA íntegra? Use os fluxos abaixo.</p>
+      <div class="guide-grid">
+        <article class="card guide-card"><span class="feature-code">NO WINDOWS</span><h3>Abra a central técnica.</h3><ol><li>Conecte o pendrive e abra o volume de dados ATHENA.</li><li>Execute <code>INICIAR-ATHENA.cmd</code>.</li><li>Comece pelo dashboard ou pelo assistente. Use o modo avançado para o catálogo completo.</li><li>Salve relatórios e confira o resultado antes de aplicar mudanças.</li></ol></article>
+        <article class="card guide-card"><span class="feature-code">PELO MENU DE BOOT</span><h3>Entre sem instalar.</h3><ol><li>Abra o menu UEFI/boot do computador conforme o fabricante e escolha o dispositivo USB correto.</li><li>No Ventoy, escolha a opção 01 para recuperação.</li><li>Identifique origem e destino. O disco X: do WinPE é temporário.</li><li>Copie para outro dispositivo e valide antes do reparo ou reinstalação.</li></ol></article>
+        <article class="card guide-card"><span class="feature-code">BACKUP E VERIFICAÇÃO</span><h3>Proteja antes de alterar.</h3><ol><li>Selecione apenas pastas e dados que tem autorização para copiar.</li><li>Revise o tamanho, o disco de destino e a ausência de links ou conteúdo somente na nuvem.</li><li>Confirme a operação e aguarde os hashes.</li><li>Não apague a origem se houver divergência, falha ou marcador de backup incompleto.</li></ol></article>
+        <article class="card guide-card"><span class="feature-code">WINDOWS / ATLASOS</span><h3>Finalize interativamente.</h3><ol><li>Revise licença, edição, destino e backup antes da instalação.</li><li>Conclua a preparação inicial do Windows e as atualizações necessárias.</li><li>Siga o Atlas Manager, se desejar aplicar o AtlasOS. Não presuma que a imagem preparada já contém a configuração aplicada.</li><li>Confira o checklist e teste periféricos e aplicativos após reiniciar.</li></ol></article>
+      </div>
+      <div class="docs-note"><strong>Atalhos do Rescue OS:</strong> F1 abre arquivos; F3 marca a origem e F4 copia para o destino; F2 lista discos; F8 abre recuperação com confirmação. F9 abre terminal, F10 editor e F11/F12 reiniciam/desligam mediante confirmação. Não use reparo como primeiro passo quando houver risco de perda de dados.</div>
+    </section>
+
+    <section class="section shell" id="ferramentas" aria-labelledby="tools-title">
+      <div class="section-head"><p class="eyebrow">05 / ACERVO DE FERRAMENTAS</p><h2 id="tools-title">Especializadas, sem ocupar a central.</h2><p>O Toolkit organiza utilitários de terceiros em atalhos e pacotes locais. Os programas abaixo não são distribuídos pelo site; consulte seus fornecedores e licenças.</p></div>
+      <div class="tools-grid">
+        <article class="card"><h3>Diagnóstico e desempenho</h3><p>CPU-Z, CrystalDiskInfo, CrystalDiskMark, LibreHardwareMonitor, Sysinternals, WizTree e ferramentas de análise de carga.</p></article>
+        <article class="card"><h3>Rede, drivers e manutenção</h3><p>Snappy Driver Installer, ferramentas de inventário e acervo local de INF. O acervo de drivers é específico e não universal.</p></article>
+        <article class="card"><h3>Onze pacotes extras</h3><ul class="compact-list"><li>TestDisk / PhotoRec</li><li>FurMark 2</li><li>Intel PresentMon</li><li>OCCT Personal</li><li>HWiNFO</li><li>WhoCrashed Home</li><li>Revo Uninstaller</li><li>Rufus</li><li>GPU-Z</li><li>Everything</li><li>DDU</li></ul></article>
+      </div>
+      <p class="fine-print">Algumas ferramentas exigem elevação, instalação, conexão, licença específica ou revisão manual. Não há suporte universal a dispositivos, sensores ou drivers.</p>
+    </section>
+
+    <section class="section shell" id="interface" aria-labelledby="gallery-title">
+      <div class="section-head"><p class="eyebrow">06 / INTERFACE</p><h2 id="gallery-title">A mesma lógica, em qualquer modo.</h2><p>As capturas apresentam a interface Windows do Toolkit. Não são mockups de uma interface web nem uma demonstração executável.</p></div>
+      <div class="gallery">
+        <figure class="screenshot-card"><a href="assets/modo-compacto.png" aria-label="Ampliar captura do modo compacto"><img loading="lazy" src="assets/modo-compacto.png" width="760" height="550" alt="Interface em resolução de 760 por 550, com navegação por ícones e os quatro cartões de sintomas."></a><figcaption><strong>Modo compacto</strong><span>Interface real em janela reduzida com navegação por ícones.</span></figcaption></figure>
+        <figure class="screenshot-card"><a href="assets/historico-exemplo.png" aria-label="Ampliar captura do histórico de exemplo sintético"><img loading="lazy" src="assets/historico-exemplo.png" width="1280" height="850" alt="Relatórios antes e depois com barras por estado. A tela informa que os números são um exemplo sintético e que não houve reparo real."></a><figcaption><strong>Histórico comparativo <span class="badge small">Exemplo sintético</span></strong><span>Mostra a organização dos indicadores; não representa ganhos medidos após reparo.</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="validacao" aria-labelledby="validation-title">
+      <div class="section-head"><p class="eyebrow">07 / VALIDAÇÃO E LIMITES</p><h2 id="validation-title">O que foi verificado.</h2><p>Os testes são evidências de funcionamento em condições específicas, não uma certificação técnica ou garantia para qualquer computador.</p></div>
+      <div class="validation-grid">
+        <article class="card validation"><span class="status verified">TESTADO EM VM</span><strong>9/9</strong><h3>Ambientes de inicialização</h3><p>As nove entradas do menu foram verificadas em ambiente virtual isolado. Isso não equivale a boot físico universal, nem certifica todos os recursos de cada ambiente.</p></article>
+        <article class="card validation"><span class="status verified">TESTADO</span><strong>73</strong><h3>Ações preservadas</h3><p>Central WPF iniciada em modo de teste, navegação, pesquisa, catálogo e rotas guiadas conferidos. Nem todos os utilitários individuais foram executados.</p></article>
+        <article class="card validation"><span class="status verified">TESTADO COM FIXTURE</span><strong>SHA-256</strong><h3>Cópia e integridade</h3><p>Cópia real de arquivos sintéticos entre discos, com hashes independentes. Cancelamento, contadores de progresso e divergências de integridade foram verificados.</p></article>
+        <article class="card validation"><span class="status pending">NÃO VALIDADO INTEGRALMENTE</span><strong>AtlasOS</strong><h3>Aplicação completa</h3><p>O instalador Windows com preparação Atlas foi exercitado, mas a conclusão de todos os passos no Atlas Manager não foi validada. Requer participação do operador.</p></article>
+      </div>
+      <div class="note"><strong>Limites importantes:</strong> diagnósticos dependem das permissões, sensores e do hardware. SMART N/D não significa saúde. O estado OK vale apenas para o indicador observado, não certifica o sistema completo. Compare relatórios do mesmo computador e condições semelhantes.</div>
+    </section>
+
+    <section class="section shell documentation" id="documentacao" aria-labelledby="docs-title">
+      <div class="section-head"><p class="eyebrow">08 / DOCUMENTAÇÃO E PROCEDÊNCIA</p><h2 id="docs-title">Projeto independente, com transparência.</h2><p>Esta página apresenta a documentação, os recursos e evidências da revisão ATHENA Toolkit 2.0. Não inclui arquivos ISO, drivers, executáveis, códigos privados ou credenciais. Obtenha software e licenças diretamente de fontes oficiais.</p></div>
+      <div class="credits-grid">
+        <article class="card"><h3>Projeto de origem</h3><p>Desenvolvimento derivado do <a href="https://github.com/felipevieiraSR/pendrive-kit-tecnico" rel="noopener noreferrer">Pendrive Kit Técnico, de Felipe Saliba</a>. Consulte o repositório original e sua licença para informações de atribuição e reutilização.</p><p>ATHENA é uma adaptação independente, sem afiliação oficial com os fabricantes das ferramentas citadas.</p></article>
+        <article class="card"><h3>Software de terceiros</h3><p>Windows, AtlasOS, Ventoy, utilitários e ambientes Linux têm termos e licenças próprios. A documentação não estabelece uma licença única para a coleção completa e não concede autorização de redistribuição.</p><p>Para a instalação do Windows, utilize mídia e licença legítimas. As marcas citadas pertencem a seus titulares.</p></article>
+      </div>
+
+    </section>
+    <section class="section shell" id="links" aria-labelledby="links-title">
+      <div class="section-head"><p class="eyebrow">09 / LINKS OFICIAIS</p><h2 id="links-title">Obtenha os componentes na fonte.</h2><p>As páginas abaixo pertencem aos projetos e fabricantes indicados. Os downloads e requisitos podem mudar; escolha a edição compatível, confira assinaturas ou hashes e respeite as licenças. Não há link para baixar o ATHENA completo.</p></div>
+      <div class="links-grid">
+        <article class="card link-card"><h3>Mídia, Windows e preparação</h3>
+          <a href="https://www.ventoy.net/en/download.html" rel="noopener noreferrer"><span>Ventoy</span><small>Downloads e SHA-256 ↗</small></a>
+          <a href="https://www.ventoy.net/en/doc_start.html" rel="noopener noreferrer"><span>Ventoy</span><small>Guia de instalação/uso ↗</small></a>
+          <a href="https://www.microsoft.com/pt-br/software-download/windows11" rel="noopener noreferrer"><span>Microsoft Windows 11</span><small>ISO e ferramenta oficial ↗</small></a>
+          <a href="https://atlasos.net/docs/install/" rel="noopener noreferrer"><span>AtlasOS</span><small>Guia de instalação ↗</small></a>
+          <a href="https://atlasos.net/" rel="noopener noreferrer"><span>Atlas Manager</span><small>Download no site oficial ↗</small></a>
+          <a href="https://learn.microsoft.com/pt-br/windows-hardware/get-started/adk-install" rel="noopener noreferrer"><span>Windows ADK / WinPE</span><small>Preparação legítima de WinPE ↗</small></a>
+        </article>
+        <article class="card link-card"><h3>Ambientes de boot</h3>
+          <a href="https://www.hirensbootcd.org/download/" rel="noopener noreferrer"><span>Hiren's BootCD PE</span><small>Download ↗</small></a>
+          <a href="https://www.system-rescue.org/download/" rel="noopener noreferrer"><span>SystemRescue</span><small>ISO e hashes ↗</small></a>
+          <a href="https://rescuezilla.com/download.html" rel="noopener noreferrer"><span>Rescuezilla</span><small>ISO ↗</small></a>
+          <a href="https://gparted.org/download.php" rel="noopener noreferrer"><span>GParted Live</span><small>ISO ↗</small></a>
+          <a href="https://www.linuxmint.com/download.php" rel="noopener noreferrer"><span>Linux Mint</span><small>Escolher Xfce ↗</small></a>
+          <a href="https://memtest.org/" rel="noopener noreferrer"><span>Memtest86+</span><small>Download ↗</small></a>
+          <a href="https://www.memtest86.com/download.htm" rel="noopener noreferrer"><span>PassMark MemTest86</span><small>Download oficial ↗</small></a>
+        </article>
+        <article class="card link-card"><h3>Diagnóstico e manutenção</h3>
+          <a href="https://www.cpuid.com/softwares/cpu-z.htm" rel="noopener noreferrer"><span>CPU-Z</span><small>CPUID ↗</small></a>
+          <a href="https://crystalmark.info/en/download/" rel="noopener noreferrer"><span>CrystalDiskInfo / Mark</span><small>Crystal Dew World ↗</small></a>
+          <a href="https://diskanalyzer.com/download" rel="noopener noreferrer"><span>WizTree</span><small>Download ↗</small></a>
+          <a href="https://learn.microsoft.com/pt-br/sysinternals/downloads/sysinternals-suite" rel="noopener noreferrer"><span>Sysinternals</span><small>Microsoft Learn ↗</small></a>
+          <a href="https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases" rel="noopener noreferrer"><span>LibreHardwareMonitor</span><small>Releases ↗</small></a>
+          <a href="https://www.glenn.delahoy.com/snappy-driver-installer-origin/" rel="noopener noreferrer"><span>SDIO</span><small>Fornecedor ↗</small></a>
+          <a href="https://www.malwarebytes.com/pt-br/adwcleaner" rel="noopener noreferrer"><span>AdwCleaner</span><small>Malwarebytes ↗</small></a>
+        </article>
+        <article class="card link-card"><h3>Pacotes adicionais</h3>
+          <a href="https://www.cgsecurity.org/wiki/TestDisk_Download" rel="noopener noreferrer"><span>TestDisk / PhotoRec</span><small>CGSecurity ↗</small></a>
+          <a href="https://github.com/GameTechDev/PresentMon/releases" rel="noopener noreferrer"><span>Intel PresentMon</span><small>Releases ↗</small></a>
+          <a href="https://www.ocbase.com/download-personal" rel="noopener noreferrer"><span>OCCT Personal</span><small>Download ↗</small></a>
+          <a href="https://www.hwinfo.com/download/" rel="noopener noreferrer"><span>HWiNFO</span><small>Download ↗</small></a>
+          <a href="https://www.resplendence.com/whocrashed" rel="noopener noreferrer"><span>WhoCrashed</span><small>Fornecedor ↗</small></a>
+          <a href="https://www.revouninstaller.com/br/revo-uninstaller-free-download/" rel="noopener noreferrer"><span>Revo Uninstaller Free</span><small>Download ↗</small></a>
+          <a href="https://rufus.ie/pt_BR/" rel="noopener noreferrer"><span>Rufus</span><small>Download ↗</small></a>
+          <a href="https://www.techpowerup.com/download/techpowerup-gpu-z/" rel="noopener noreferrer"><span>GPU-Z</span><small>TechPowerUp ↗</small></a>
+          <a href="https://www.voidtools.com/downloads/" rel="noopener noreferrer"><span>Everything</span><small>voidtools ↗</small></a>
+          <a href="https://www.wagnardsoft.com/display-driver-uninstaller-DDU" rel="noopener noreferrer"><span>DDU</span><small>Wagnardsoft ↗</small></a>
+          <a href="https://www.geeks3d.com/furmark/" rel="noopener noreferrer"><span>FurMark 2</span><small>Geeks3D ↗</small></a>
+        </article>
+      </div>
+      <div class="note"><strong>Aplicativos comuns (opcionais):</strong> <a href="https://www.7-zip.org/download.html" rel="noopener noreferrer">7-Zip</a> · <a href="https://www.videolan.org/vlc/" rel="noopener noreferrer">VLC</a> · <a href="https://www.sumatrapdfreader.org/download-free-pdf-viewer" rel="noopener noreferrer">SumatraPDF</a> · <a href="https://www.google.com/chrome/" rel="noopener noreferrer">Chrome</a> · <a href="https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist" rel="noopener noreferrer">Visual C++ Redistributable</a> · <a href="https://dotnet.microsoft.com/pt-br/download" rel="noopener noreferrer">Runtimes .NET</a>. Instale somente as dependências necessárias e compatíveis; versões fora de suporte exigem migração ou revisão do aplicativo.</div>
+      <div class="note"><strong>Uso responsável:</strong> ferramentas de benchmark e reparo não devem ser executadas em discos com suspeita de falha física antes de preservar os dados. Consulte as licenças: algumas edições gratuitas são limitadas ao uso pessoal ou não comercial. O DDU é um exemplo de software com restrições de redistribuição.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><a class="brand" href="#inicio"><img src="assets/favicon.svg" width="36" height="36" alt=""><span><strong>ATHENA</strong><small>TOOLKIT 2.0</small></span></a><p>Documentação do projeto • diagnóstico, recuperação e manutenção. <a href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório no GitHub</a>.</p><a href="#inicio">Voltar ao início ↑</a></div>
+    <div class="shell footer-note">Página estática, sem autenticação, rastreamento ou downloads de programas. Operações de manutenção exigem revisão e autorização do operador.</div>
+  </footer>
+</body>
+</html>
