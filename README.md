@@ -9,7 +9,13 @@
 
 ATHENA Toolkit 2.0 é uma adaptação independente de um kit multiboot para uso técnico, com um painel WPF e recursos de diagnóstico, backup verificado, relatórios, orientação por sintomas e recuperação.
 
-**Este repositório contém apenas a documentação do projeto e capturas da interface.** Não disponibiliza as ISOs, executáveis, scripts privados, acervo de drivers nem o pacote completo ATHENA. Use licenças legítimas e fontes oficiais para preparar uma mídia independente.
+**O repositório contém a documentação, capturas da interface e o código-fonte aprovado na edição de fontes do GitHub Releases.** Não disponibiliza ISOs, executáveis de terceiros, drivers pessoais nem o pacote completo inicializável. Use licenças legítimas e fontes oficiais para preparar uma mídia independente.
+
+## Download
+
+[Baixar ATHENA Toolkit 2.0 — fontes e guia (ZIP)](https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.0-source/ATHENA-Toolkit-2.0-fontes.zip) · [Notas e SHA-256](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.0-source) · [Contador real de downloads](https://lorderon34.github.io/athena-toolkit/#download).
+
+A edição de fontes deve ser extraída e preparada conforme seu guia; não é um instalador autossuficiente. O contador consulta o download_count público do arquivo ZIP no GitHub Releases e não contabiliza pessoas únicas.
 
 ### Recursos documentados
 
@@ -50,4 +56,4 @@ O projeto deriva do [Pendrive Kit Técnico, de Felipe Saliba](https://github.com
 
 ## Site estático
 
-Os arquivos index.html e assets/ formam a página de documentação PT-BR, responsiva e sem dependências externas, scripts de rastreamento ou autenticação. Os arquivos estão preparados para publicação via GitHub Pages na raiz deste repositório (.nojekyll).
+Os arquivos index.html e assets/ formam a página de documentação PT-BR, responsiva e sem frameworks, scripts de rastreamento ou autenticação. A área de downloads consulta a API pública do GitHub. Os arquivos estão preparados para publicação via GitHub Pages na raiz deste repositório (.nojekyll).

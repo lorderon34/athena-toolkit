@@ -19,7 +19,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
-body { margin: 0; min-width: 300px; background: var(--bg); }
+body { margin: 0; min-width: 300px; background: var(--bg); overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--cyan); text-underline-offset: .2em; }
 a:hover { color: #91e3ff; }
@@ -164,7 +164,7 @@ summary small { display: block; font-size: .78rem; color: var(--muted); margin-t
   .tools-grid .card:last-child { grid-column: 1 / -1; }
   .compact-list { columns: 3; }
 }
-@media (max-width: 790px) {
+@media (max-width: 940px) {
   html { scroll-padding-top: 3.5rem; }
   .shell { width: calc(100% - 36px); }
   .site-header { position: static; }
@@ -242,3 +242,19 @@ summary small { display: block; font-size: .78rem; color: var(--muted); margin-t
 .link-card a small { font-size: .75rem; color: var(--cyan); text-align: right; }
 .link-card a:hover span { color: var(--cyan); }
 @media(max-width: 680px){ .prep-steps, .links-grid { grid-template-columns: 1fr; } .prep-card { padding: 18px 16px; } }
+
+/* Public release and live file count */
+.release-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.1rem;align-items:stretch}
+.release-info,.release-counter{padding:clamp(1.2rem,3vw,2rem)}
+.release-info .status{margin-bottom:1rem}
+.release-info h3{font-size:clamp(1.2rem,2.7vw,1.8rem);margin:.2rem 0 .75rem}
+.release-info .hero-actions{margin-top:1.3rem}
+.release-meta{display:flex;flex-wrap:wrap;gap:1.4rem;margin:1.4rem 0 .6rem;padding:1rem 0;border-top:1px solid var(--line)}
+.release-meta dt{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.release-meta dd{margin:0;color:var(--text);font-weight:650}
+.release-counter{background:linear-gradient(150deg,var(--panel-hi),var(--panel));border-color:var(--line-hi);display:flex;flex-direction:column;align-items:flex-start}
+.counter-number{font-size:clamp(3rem,8vw,5.1rem);font-variant-numeric:tabular-nums;font-weight:700;color:var(--cyan);line-height:1.1;word-break:break-word}
+.counter-refresh{font:inherit;cursor:pointer;margin:.4rem 0 .8rem}
+.counter-refresh:disabled{opacity:.65;cursor:wait}
+.release-counter p{margin:.5rem 0}
+@media(max-width:720px){.release-grid{grid-template-columns:minmax(0,1fr)}.release-info .hero-actions{gap:.6rem}}
