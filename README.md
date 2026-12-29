@@ -9,13 +9,16 @@
 
 ATHENA Toolkit 2.0 é uma adaptação independente de um kit multiboot para uso técnico, com um painel WPF e recursos de diagnóstico, backup verificado, relatórios, orientação por sintomas e recuperação.
 
-**O repositório contém a documentação, capturas da interface e o código-fonte aprovado na edição de fontes do GitHub Releases.** Não disponibiliza ISOs, executáveis de terceiros, drivers pessoais nem o pacote completo inicializável. Use licenças legítimas e fontes oficiais para preparar uma mídia independente.
+**O repositório contém documentação, capturas e links para os releases do projeto.** O pacote ampliado reúne o código e componentes redistribuíveis, sem imagens ISO, dados pessoais, drivers particulares ou software com restrições de redistribuição.
 
 ## Download
 
-[Baixar ATHENA Toolkit 2.0 — fontes e guia (ZIP)](https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.0-source/ATHENA-Toolkit-2.0-fontes.zip) · [Notas e SHA-256](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.0-source) · [Contador real de downloads](https://lorderon34.github.io/athena-toolkit/#download).
+**[Baixar pacote ampliado ATHENA Toolkit 2.0 (ZIP)](https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.1-kit/ATHENA-Toolkit-2.0-preparador.zip)** · [Notas e SHA-256](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.1-kit)
 
-A edição de fontes deve ser extraída e preparada conforme seu guia; não é um instalador autossuficiente. O contador consulta o download_count público do arquivo ZIP no GitHub Releases e não contabiliza pessoas únicas.
+Inclui painel, scripts, guia, preparador de componentes e os arquivos de terceiros cuja redistribuição foi verificada, com os respectivos avisos e licenças. Para os demais componentes, o preparador orienta o download direto do fornecedor. Catálogo de 43 entradas: três incluídas, onze downloads de versões fixadas via WinGet e 29 links oficiais para obtenção manual. Extraia o ZIP e abra `PREPARAR-ATHENA.cmd`. O menu permite verificar o pacote, abrir as fontes oficiais e baixar ou importar versões fixadas de extras quando disponíveis. Instalação, formatação, aceite dos termos e uso das ferramentas permanecem sob controle do operador. Não é uma ISO nem uma mídia inicializável pronta.
+
+- [Edição anterior: apenas fontes e guia](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.0-source).
+- [Contador real de downloads](https://lorderon34.github.io/athena-toolkit/#download): soma das contagens oficiais dos dois ZIPs, não pessoas únicas.
 
 ### Recursos documentados
 
@@ -40,7 +43,7 @@ A edição de fontes deve ser extraída e preparada conforme seu guia; não é u
 
 **Recuperação e boot:** [Hiren’s BootCD PE](https://www.hirensbootcd.org/download/) · [SystemRescue](https://www.system-rescue.org/download/) · [Rescuezilla](https://rescuezilla.com/download.html) · [GParted Live](https://gparted.org/download.php) · [Linux Mint](https://www.linuxmint.com/download.php) · [Memtest86+](https://memtest.org/) · [PassMark MemTest86](https://www.memtest86.com/download.htm).
 
-**Utilitários e dependências:** consulte a [lista agrupada de downloads oficiais](https://lorderon34.github.io/athena-toolkit/#links). Cada componente segue os próprios termos. Esta documentação não oferece espelhos ou instaladores.
+**Utilitários e dependências:** consulte a [lista agrupada de downloads oficiais](https://lorderon34.github.io/athena-toolkit/#links). Cada componente segue os próprios termos. O catálogo do preparador distingue os itens incluídos daqueles obtidos no site oficial.
 
 ## Validação e limites
 

@@ -41,10 +41,10 @@
         <h1 id="hero-title">Diagnosticar.<br>Recuperar.<br><span>Reparar com controle.</span></h1>
         <p class="lead">Uma central técnica portátil para diagnosticar PCs, preservar arquivos e apoiar a manutenção do Windows, dentro do sistema ou diretamente pelo pendrive.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#download">Baixar fontes <span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="#download">Baixar Toolkit <span aria-hidden="true">↓</span></a>
           <a class="button secondary" href="#primeiros-passos">Guia de uso</a>
         </div>
-        <p class="fine-print">Código e guia disponíveis em <a href="#download">GitHub Releases</a>. Nenhum instalador, ISO ou executável de terceiros é hospedado aqui; consulte os <a href="#links">downloads oficiais</a>.</p>
+        <p class="fine-print">Baixe o pacote de preparação em <a href="#download">GitHub Releases</a>. Componentes sujeitos a restrições são obtidos diretamente pelos <a href="#links">downloads oficiais</a>.</p>
       </div>
       <figure class="hero-visual">
         <div class="frame-header"><span><i></i><i></i><i></i></span><span>CENTRAL TÉCNICA / ASSISTENTE</span><span>2.0</span></div>
@@ -63,24 +63,24 @@
     </div>
 
     <section class="section shell" id="download" aria-labelledby="download-title">
-      <div class="section-head"><p class="eyebrow">DOWNLOAD / EDIÇÃO DE FONTES</p><h2 id="download-title">Leve o projeto adiante.</h2><p>Baixe o código e os scripts ATHENA 2.0 com o guia de preparação. O pacote não é uma imagem inicializável pronta: obtenha os componentes de terceiros nas fontes oficiais e siga as instruções incluídas.</p></div>
+      <div class="section-head"><p class="eyebrow">DOWNLOAD / PACOTE DE PREPARAÇÃO</p><h2 id="download-title">Monte seu ATHENA Toolkit.</h2><p>Baixe o pacote ampliado com painel, scripts, documentação e preparador de componentes. O <a href="catalogo-oficial.csv">catálogo de componentes (CSV)</a> reúne 43 entradas: 3 ferramentas incluídas, 11 opções de download via WinGet e 29 links oficiais para obtenção manual. Não é uma imagem de pendrive pronta.</p></div>
       <div class="release-grid">
         <article class="card release-info">
-          <span class="status verified">EDIÇÃO DE FONTES • 2.0</span>
-          <h3>ATHENA Toolkit 2.0 — Fontes e guia</h3>
-          <p>ZIP com scripts de automação, interface WPF e documentação. Sem ISOs, drivers pessoais ou executáveis de terceiros.</p>
-          <div class="hero-actions"><a class="button primary" id="release-download" href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.0-source/ATHENA-Toolkit-2.0-fontes.zip">Baixar ZIP <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.0-source">Versão e SHA-256 ↗</a></div>
-          <dl class="release-meta"><div><dt>Tamanho</dt><dd id="release-size">Consultar versão</dd></div><div><dt>Versão</dt><dd>2.0.0-source</dd></div></dl>
-          <p class="fine-print">Não grave o ZIP diretamente no pendrive. Leia o guia antes de preparar a mídia ou executar operações de manutenção.</p>
+          <span class="status verified">PACOTE DE PREPARAÇÃO • 2.0.1</span>
+          <h3>ATHENA Toolkit 2.0 — Preparador e ferramentas</h3>
+          <p>ZIP com interface, scripts, licenças, catálogo e preparador. Inclui 7-Zip (com código-fonte), CrystalDiskMark Standard portátil e Intel PresentMon CLI. Não inclui ISOs, drivers pessoais ou programas sem licença de redistribuição verificada.</p>
+          <div class="hero-actions"><a class="button primary" id="release-download" href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.1-kit/ATHENA-Toolkit-2.0-preparador.zip">Baixar pacote ZIP <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.1-kit">Versão e SHA-256 ↗</a></div>
+          <dl class="release-meta"><div><dt>Tamanho</dt><dd id="release-size">Consultar versão</dd></div><div><dt>Versão</dt><dd>2.0.1-kit</dd></div></dl>
+          <p class="fine-print">Extraia o ZIP numa pasta local e abra <code>PREPARAR-ATHENA.cmd</code>. O menu oferece conferência de integridade, links oficiais, download de versões fixadas via WinGet e integração de extras verificados. Não formata discos nem executa instaladores. <a href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.0-source/ATHENA-Toolkit-2.0-fontes.zip">Baixar apenas fontes e guia (edição anterior)</a>.</p>
         </article>
         <article class="card release-counter" aria-labelledby="download-counter-title">
           <p class="eyebrow" id="download-counter-title">CONTADOR DE DOWNLOADS</p>
           <strong id="download-count" class="counter-number" aria-live="polite" aria-atomic="true">—</strong>
-          <p>Downloads registrados do ZIP desta versão</p>
-          <p id="download-status" class="fine-print" role="status">Consultando a estatística pública do GitHub Releases…</p>
+          <p>Downloads registrados das duas edições ZIP</p>
+          <p id="download-detail" class="fine-print">Consultando contagens individuais.</p><p id="download-status" class="fine-print" role="status">Consultando a estatística pública do GitHub Releases…</p>
           <button class="button secondary counter-refresh" id="download-refresh" type="button">Atualizar contador</button>
           <noscript><p class="fine-print">Ative JavaScript para consultar o contador. O ZIP continua disponível no link acima.</p></noscript>
-          <p class="fine-print">Fonte: contador oficial do arquivo no GitHub Releases. Contabiliza solicitações de download, não pessoas únicas. Não inclui cópias do repositório, cliques locais ou os componentes de terceiros.</p>
+          <p class="fine-print">Fonte: soma dos contadores oficiais dos ZIPs de preparação e fontes no GitHub Releases. Contabiliza downloads, não pessoas únicas. Não inclui cópias do repositório nem downloads diretamente dos fornecedores.</p>
         </article>
       </div>
     </section>
@@ -134,7 +134,7 @@
     </section>
 
     <section class="section shell" id="primeiros-passos" aria-labelledby="guide-title">
-      <div class="section-head"><p class="eyebrow">04 / DOCUMENTAÇÃO PRÁTICA</p><h2 id="guide-title">Como usar o Toolkit.</h2><p>Esta página não fornece a distribuição ATHENA. O guia de preparação abaixo permite montar uma mídia multiboot independente com imagens oficiais; isso não recria a interface nem o Rescue OS próprios do projeto.</p></div>
+      <div class="section-head"><p class="eyebrow">04 / DOCUMENTAÇÃO PRÁTICA</p><h2 id="guide-title">Como usar o Toolkit.</h2><p>O pacote disponibiliza o painel e um preparador para organizar os componentes oficiais. O guia abaixo auxilia a montagem de uma mídia multiboot; as imagens de boot precisam ser obtidas ou construídas legalmente. O Rescue OS WinPE personalizado não está pré-compilado no ZIP.</p></div>
       <div class="prep-card card">
         <div class="prep-head"><span class="feature-code">PRÉ-REQUISITOS / PREPARAÇÃO DO USB</span><h3>Prepare a mídia com segurança.</h3><p>Para um conjunto semelhante, use um pendrive dedicado com capacidade suficiente para as imagens escolhidas; 32 GB foi a referência do projeto, mas os tamanhos mudam. Mantenha margem de espaço e outro disco saudável para os backups. Confira UEFI, arquitetura e requisitos de cada sistema.</p></div>
         <ol class="prep-steps">
@@ -187,7 +187,7 @@
     </section>
 
     <section class="section shell documentation" id="documentacao" aria-labelledby="docs-title">
-      <div class="section-head"><p class="eyebrow">08 / DOCUMENTAÇÃO E PROCEDÊNCIA</p><h2 id="docs-title">Projeto independente, com transparência.</h2><p>Esta página apresenta a documentação, os recursos e evidências da revisão ATHENA Toolkit 2.0. A edição de fontes publica somente o código e os guias aprovados. Não inclui arquivos ISO, drivers, executáveis de terceiros, dados pessoais ou credenciais. Obtenha software e licenças diretamente de fontes oficiais.</p></div>
+      <div class="section-head"><p class="eyebrow">08 / DOCUMENTAÇÃO E PROCEDÊNCIA</p><h2 id="docs-title">Projeto independente, com transparência.</h2><p>Esta página apresenta a documentação, os recursos e evidências da revisão ATHENA Toolkit 2.0. O pacote ampliado disponibiliza os scripts, os componentes com redistribuição autorizada e suas licenças, além do preparador. ISOs e software restrito devem ser obtidos dos fabricantes. Nenhum driver pessoal, dado pessoal ou credencial é publicado.</p></div>
       <div class="credits-grid">
         <article class="card"><h3>Projeto de origem</h3><p>Desenvolvimento derivado do <a href="https://github.com/felipevieiraSR/pendrive-kit-tecnico" rel="noopener noreferrer">Pendrive Kit Técnico, de Felipe Saliba</a>. Consulte o repositório original e sua licença para informações de atribuição e reutilização.</p><p>ATHENA é uma adaptação independente, sem afiliação oficial com os fabricantes das ferramentas citadas.</p></article>
         <article class="card"><h3>Software de terceiros</h3><p>Windows, AtlasOS, Ventoy, utilitários e ambientes Linux têm termos e licenças próprios. A documentação não estabelece uma licença única para a coleção completa e não concede autorização de redistribuição.</p><p>Para a instalação do Windows, utilize mídia e licença legítimas. As marcas citadas pertencem a seus titulares.</p></article>
@@ -195,7 +195,7 @@
 
     </section>
     <section class="section shell" id="links" aria-labelledby="links-title">
-      <div class="section-head"><p class="eyebrow">09 / LINKS OFICIAIS</p><h2 id="links-title">Obtenha os componentes na fonte.</h2><p>As páginas abaixo pertencem aos projetos e fabricantes indicados. Os downloads e requisitos podem mudar; escolha a edição compatível, confira assinaturas ou hashes e respeite as licenças. O pacote disponibilizado contém fontes e guias, não a mídia multiboot completa.</p></div>
+      <div class="section-head"><p class="eyebrow">09 / LINKS OFICIAIS</p><h2 id="links-title">Obtenha os componentes na fonte.</h2><p>As páginas abaixo pertencem aos projetos e fabricantes indicados. Os downloads e requisitos podem mudar; escolha a edição compatível, confira assinaturas ou hashes e respeite as licenças. O preparador incluído ajuda a organizar os downloads; o pacote não é uma mídia multiboot completa.</p></div>
       <div class="links-grid">
         <article class="card link-card"><h3>Mídia, Windows e preparação</h3>
           <a href="https://www.ventoy.net/en/download.html" rel="noopener noreferrer"><span>Ventoy</span><small>Downloads e SHA-256 ↗</small></a>
@@ -243,7 +243,7 @@
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner"><a class="brand" href="#inicio"><img src="assets/favicon.svg" width="36" height="36" alt=""><span><strong>ATHENA</strong><small>TOOLKIT 2.0</small></span></a><p>Documentação do projeto • diagnóstico, recuperação e manutenção. <a href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório no GitHub</a>.</p><a href="#inicio">Voltar ao início ↑</a></div>
-    <div class="shell footer-note">Página estática, sem autenticação ou rastreadores próprios. O contador consulta a API pública do GitHub apenas para exibir a estatística do arquivo. Operações de manutenção exigem revisão e autorização do operador.</div>
+    <div class="shell footer-note">Página estática, sem autenticação ou rastreadores próprios. O contador consulta a API pública do GitHub apenas para exibir as estatísticas dos arquivos ZIP publicados. Operações de manutenção exigem revisão e autorização do operador.</div>
   </footer>
   <script src="assets/downloads.js" defer></script>
 </body>
