@@ -1,36 +1,40 @@
-# ATHENA Toolkit 2.1 Intelligent Edition
+# ATHENA Toolkit 2.3 Intelligent Technician Edition
 
 **Central técnica portátil para diagnóstico, manutenção e recuperação.**
 [🌐 Abrir a documentação do projeto](https://lorderon34.github.io/athena-toolkit/)
 
-![Captura do assistente de sintomas ATHENA Toolkit 2.0](assets/assistente.png)
+![Captura real da interface ATHENA Toolkit 2.3 com dados inteiramente fictícios](assets/painel-23-demo.png)
 
 ## O que é
 
-ATHENA Toolkit 2.1 é uma adaptação independente de um kit multiboot para uso técnico, com um painel WPF e recursos de diagnóstico, backup verificado, relatórios, orientação por sintomas e recuperação.
+ATHENA Toolkit 2.3 é uma adaptação independente de um kit multiboot para uso técnico, com um painel WPF e recursos de diagnóstico, backup verificado, relatórios, orientação por sintomas e recuperação.
 
 **O repositório contém documentação, capturas e links para os releases do projeto.** O pacote ampliado reúne o código e componentes redistribuíveis, sem imagens ISO, dados pessoais, drivers particulares ou software com restrições de redistribuição.
 
 ## Download
 
-**[Baixar ATHENA Toolkit 2.1 (ZIP)](https://github.com/lorderon34/athena-toolkit/releases/download/v2.1.0-kit/ATHENA-Toolkit-2.1-preparador.zip)** · [Notas e SHA-256](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.1.0-kit)
+**[Baixar ATHENA Toolkit 2.3 (ZIP)](https://github.com/lorderon34/athena-toolkit/releases/download/v2.3.0-kit/ATHENA-Toolkit-2.3-preparador.zip)** · [Notas e SHA-256](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.3.0-kit)
 
-Inclui painel, scripts, guia, preparador de componentes e os arquivos de terceiros cuja redistribuição foi verificada, com os respectivos avisos e licenças. Para os demais componentes, o preparador orienta o download direto do fornecedor. Catálogo de 43 entradas: três incluídas, onze downloads de versões fixadas via WinGet e 29 links oficiais para obtenção manual. Extraia o ZIP e abra `PREPARAR-ATHENA.cmd`. O menu permite verificar o pacote, abrir as fontes oficiais e baixar ou importar versões fixadas de extras quando disponíveis. Instalação, formatação, aceite dos termos e uso das ferramentas permanecem sob controle do operador. Não é uma ISO nem uma mídia inicializável pronta.
+Inclui painel, scripts, guia, preparador de componentes e os arquivos de terceiros cuja redistribuição foi verificada, com os respectivos avisos e licenças. Para os demais componentes, o preparador orienta o download direto do fornecedor. Catálogo de 43 entradas: três incluídas, onze downloads de versões fixadas via WinGet e 29 links oficiais para obtenção manual. Extraia o ZIP e abra `PREPARAR-ATHENA.cmd`. O menu permite verificar o pacote, abrir as fontes oficiais e baixar ou importar versões fixadas de extras quando disponíveis. Instalação, formatação, aceite dos termos e uso das ferramentas permanecem sob controle do operador. Não é uma ISO nem uma mídia inicializável pronta. A edição pública é um preparador com código e componentes redistribuíveis; não é a mídia integral de referência.
 
+- [Preparador 2.1.0](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.1.0-kit).
 - [Preparador 2.0.1](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.1-kit).
 - [Edição anterior: apenas fontes e guia](https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.0-source).
-- [Contador real de downloads](https://lorderon34.github.io/athena-toolkit/#download): soma das contagens oficiais dos três ZIPs, não pessoas únicas.
+- [Contador real de downloads](https://lorderon34.github.io/athena-toolkit/#download): soma das contagens oficiais dos quatro ZIPs, não pessoas únicas.
 
-Pacote com **Core** (painel 2.1), **Builder** (simulação de capacidade e catálogo) e **Rescue** (fontes C++ próprias; não é ISO). As capturas são da edição histórica 2.0.
+Pacote com **Core** (painel 2.3), **Builder** (simulação de capacidade e catálogo) e **Rescue** (fontes C++ próprias; não é ISO). A captura de abertura é da interface 2.3 com dados fictícios; as demais capturas históricas estão identificadas no site.
 
 ### Recursos documentados
 
-- 87 ações no painel, incluindo 14 novas.
-- Modo iniciante com 7 páginas e modo avançado com 12 páginas, incluindo o assistente de sintomas.
-- 20 fluxos guiados com perguntas, evidências e reavaliação.
-- Diagnóstico com indicadores e relatório HTML/JSON; backup com seleção, prévia, confirmação e SHA-256.
-- Histórico comparativo, checklist pós-instalação e progresso baseado em etapas e contagens reais.
-- 9 ambientes de boot; 11 pacotes extras de ferramentas no acervo pessoal preparado.
+- 88 ações de catálogo na mídia integral; componentes restritos são obtidos dos fornecedores.
+- ATHENA Local: 50 sintomas específicos + diagnóstico geral, contexto temporário da sessão e sugestões por similaridade, preservando as 20 trilhas anteriores. Regras locais, sem IA generativa e sem reparo automático.
+- Quatro modos visuais independentes das permissões: Essencial, Assistido, Profissional e Resgate. Busca de ferramentas, favoritos e acesso rápido pelo Ctrl+J.
+- AutoCheck rápido, completo ou personalizado; Hardware Center e diagnósticos com cobertura explícita. Comparação por componente quando há identidade disponível.
+- Smart Repair: planos, evidências, riscos, verificação de backup, reavaliação e exportação; intervenções não são automáticas e nem sempre podem ser revertidas.
+- Gaming Lab: importação CSV do PresentMon, escala compartilhada, diferenças das métricas e histograma de frametime.
+- USB Health: verificação incremental e completa, com distinção entre metadados e hashes revalidados. Teste temporário de escrita é opcional e requer confirmação.
+- Service Desk: ordem de serviço e relatórios locais, sem dados pessoais por padrão.
+- Rescue 2.3: seleção de arquivos por faixa, cópia conferida e retomada verificada por SHA-256. As nove imagens de referência não acompanham o ZIP.
 
 ## Guia de uso
 
@@ -50,9 +54,9 @@ Pacote com **Core** (painel 2.1), **Builder** (simulação de capacidade e catá
 
 ## Validação e limites
 
-- As 9 entradas de boot foram verificadas em ambiente virtual isolado.
-- O painel WPF, as 87 ações, navegação, pesquisa e rotas do assistente foram conferidos; as rotas foram testadas sem executar operações destrutivas.
-- Cópia de arquivos sintéticos entre discos verificada por SHA-256 e testes de integridade e progresso.
+- As 9 entradas de boot de referência foram verificadas em ambiente virtual isolado na edição 2.0; na 2.3 foram testadas incrementalmente as mudanças do Rescue.
+- O painel WPF, as 88 ações, navegação, pesquisa, quatro modos e os callbacks do assistente foram conferidos em cópia isolada. Não foram executadas intervenções destrutivas.
+- Cópia e retomada de arquivos sintéticos entre discos virtuais verificadas por SHA-256; testes de integridade, comparação, contexto e histograma com dados de exemplo.
 - A aplicação completa do AtlasOS não foi validada. Preparar o instalador Windows não significa que o AtlasOS já foi aplicado.
 - Não há certificação de estabilidade, cobertura universal de hardware ou validação individual de todos os utilitários. Compare relatórios do mesmo computador. N/D significa indisponibilidade da leitura, não ausência de falha.
 
