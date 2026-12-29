@@ -2,6 +2,7 @@
   "use strict";
   const base = "https://api.github.com/repos/lorderon34/athena-toolkit/releases/tags/";
   const packages = [
+    { tag: "v2.1.0-kit", name: "ATHENA-Toolkit-2.1-preparador.zip" },
     { tag: "v2.0.1-kit", name: "ATHENA-Toolkit-2.0-preparador.zip" },
     { tag: "v2.0.0-source", name: "ATHENA-Toolkit-2.0-fontes.zip" }
   ];
@@ -28,14 +29,14 @@
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 12000);
     try {
-      const [kit, source] = await Promise.all(packages.map(spec => fetchAsset(spec, controller.signal)));
-      const total = kit.download_count + source.download_count;
+      const [kit21, kit, source] = await Promise.all(packages.map(spec => fetchAsset(spec, controller.signal)));
+      const total = kit21.download_count + kit.download_count + source.download_count;
       if (!Number.isSafeInteger(total)) throw new Error("Total inválido");
       count.textContent = format.format(total);
-      detail.textContent = "Preparador: " + format.format(kit.download_count) + " | Fontes: " + format.format(source.download_count);
-      if (Number.isFinite(kit.size) && kit.size >= 0) {
-        const unit = kit.size >= 1024 ** 2 ? " MiB" : " KiB";
-        size.textContent = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(kit.size / (unit === " MiB" ? 1024 ** 2 : 1024)) + unit;
+      detail.textContent = "2.1: " + format.format(kit21.download_count) + " | 2.0.1: " + format.format(kit.download_count) + " | 2.0: " + format.format(source.download_count);
+      if (Number.isFinite(kit21.size) && kit21.size >= 0) {
+        const unit = kit21.size >= 1024 ** 2 ? " MiB" : " KiB";
+        size.textContent = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(kit21.size / (unit === " MiB" ? 1024 ** 2 : 1024)) + unit;
       }
       status.textContent = "Consultado no GitHub às " + new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) + " (hora local).";
     } catch (_error) {

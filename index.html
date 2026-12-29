@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ATHENA Toolkit 2.0 | Diagnóstico, manutenção e recuperação</title>
-  <meta name="description" content="Conheça o ATHENA Toolkit 2.0, uma central técnica portátil com 73 ações, 9 ambientes de boot, diagnóstico, backup verificado e assistente de recuperação.">
+  <title>ATHENA Toolkit 2.1 | Diagnóstico, manutenção e recuperação</title>
+  <meta name="description" content="Conheça o ATHENA Toolkit 2.1, uma central técnica portátil com 87 ações, 9 ambientes de boot, diagnóstico, backup verificado e assistente de recuperação.">
   <meta name="theme-color" content="#070D15">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorderon34.github.io/athena-toolkit/">
   <link rel="canonical" href="https://lorderon34.github.io/athena-toolkit/">
-  <meta property="og:title" content="ATHENA Toolkit 2.0 — Central técnica portátil">
+  <meta property="og:title" content="ATHENA Toolkit 2.1 — Intelligent Edition">
   <meta property="og:description" content="Diagnóstico, recuperação e manutenção com controle. Documentação dos recursos, menu de boot, guia de uso e limites da validação.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -20,7 +20,7 @@
     <div class="shell header-inner">
       <a class="brand" href="#inicio" aria-label="ATHENA Toolkit, início">
         <img src="assets/favicon.svg" width="40" height="40" alt="">
-        <span><strong>ATHENA</strong><small>TOOLKIT 2.0</small></span>
+        <span><strong>ATHENA</strong><small>TOOLKIT 2.1</small></span>
       </a>
       <nav aria-label="Navegação principal">
         <a href="#download">Download</a>
@@ -37,7 +37,7 @@
   <main id="conteudo">
     <section class="hero shell" id="inicio" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> PROJETO DE MANUTENÇÃO • EDIÇÃO 2.0</p>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> PROJETO DE MANUTENÇÃO • INTELLIGENT EDITION 2.1</p>
         <h1 id="hero-title">Diagnosticar.<br>Recuperar.<br><span>Reparar com controle.</span></h1>
         <p class="lead">Uma central técnica portátil para diagnosticar PCs, preservar arquivos e apoiar a manutenção do Windows, dentro do sistema ou diretamente pelo pendrive.</p>
         <div class="hero-actions">
@@ -49,12 +49,12 @@
       <figure class="hero-visual">
         <div class="frame-header"><span><i></i><i></i><i></i></span><span>CENTRAL TÉCNICA / ASSISTENTE</span><span>2.0</span></div>
         <a href="assets/assistente.png" aria-label="Abrir captura do assistente em tamanho completo"><img src="assets/assistente.png" width="1280" height="850" alt="Tela do painel ATHENA em modo avançado, com os quatro cartões de orientação: PC lento, Windows não inicia, sem internet e recuperar arquivos."></a>
-        <figcaption><span class="capture-dot" aria-hidden="true"></span> Captura real da interface em modo avançado. <span class="caption-link">Clique para ampliar <span aria-hidden="true">↗</span></span></figcaption>
+        <figcaption><span class="capture-dot" aria-hidden="true"></span> Captura histórica da interface 2.0 em modo avançado. <span class="caption-link">Clique para ampliar <span aria-hidden="true">↗</span></span></figcaption>
       </figure>
       <div class="stats" aria-label="Resumo do Toolkit">
-        <div><strong>73</strong><span>Ações no painel</span></div>
+        <div><strong>87</strong><span>Ações no painel</span></div>
         <div><strong>09</strong><span>Ambientes de boot</span></div>
-        <div><strong>04</strong><span>Guias por sintomas</span></div>
+        <div><strong>20</strong><span>Guias por sintomas</span></div>
         <div><strong>11</strong><span>Pacotes extras</span></div>
       </div>
     </section>
@@ -66,22 +66,31 @@
       <div class="section-head"><p class="eyebrow">DOWNLOAD / PACOTE DE PREPARAÇÃO</p><h2 id="download-title">Monte seu ATHENA Toolkit.</h2><p>Baixe o pacote ampliado com painel, scripts, documentação e preparador de componentes. O <a href="catalogo-oficial.csv">catálogo de componentes (CSV)</a> reúne 43 entradas: 3 ferramentas incluídas, 11 opções de download via WinGet e 29 links oficiais para obtenção manual. Não é uma imagem de pendrive pronta.</p></div>
       <div class="release-grid">
         <article class="card release-info">
-          <span class="status verified">PACOTE DE PREPARAÇÃO • 2.0.1</span>
-          <h3>ATHENA Toolkit 2.0 — Preparador e ferramentas</h3>
-          <p>ZIP com interface, scripts, licenças, catálogo e preparador. Inclui 7-Zip (com código-fonte), CrystalDiskMark Standard portátil e Intel PresentMon CLI. Não inclui ISOs, drivers pessoais ou programas sem licença de redistribuição verificada.</p>
-          <div class="hero-actions"><a class="button primary" id="release-download" href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.1-kit/ATHENA-Toolkit-2.0-preparador.zip">Baixar pacote ZIP <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/lorderon34/athena-toolkit/releases/tag/v2.0.1-kit">Versão e SHA-256 ↗</a></div>
-          <dl class="release-meta"><div><dt>Tamanho</dt><dd id="release-size">Consultar versão</dd></div><div><dt>Versão</dt><dd>2.0.1-kit</dd></div></dl>
-          <p class="fine-print">Extraia o ZIP numa pasta local e abra <code>PREPARAR-ATHENA.cmd</code>. O menu oferece conferência de integridade, links oficiais, download de versões fixadas via WinGet e integração de extras verificados. Não formata discos nem executa instaladores. <a href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.0-source/ATHENA-Toolkit-2.0-fontes.zip">Baixar apenas fontes e guia (edição anterior)</a>.</p>
+          <span class="status verified">INTELLIGENT EDITION • 2.1.0</span>
+          <h3>ATHENA Toolkit 2.1 — Core, Builder e Rescue (fontes)</h3>
+          <p>ZIP com painel Core, Builder gráfico, código próprio do Rescue, licenças, catálogo e preparador. Inclui 7-Zip (com código-fonte), CrystalDiskMark Standard portátil e Intel PresentMon CLI. Não inclui ISOs, drivers pessoais ou programas sem licença de redistribuição verificada.</p>
+          <div class="hero-actions"><a class="button primary" id="release-download" href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.1.0-kit/ATHENA-Toolkit-2.1-preparador.zip">Baixar pacote ZIP <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/lorderon34/athena-toolkit/releases/tag/v2.1.0-kit">Versão e SHA-256 ↗</a></div>
+          <dl class="release-meta"><div><dt>Tamanho</dt><dd id="release-size">Consultar versão</dd></div><div><dt>Versão</dt><dd>2.1.0-kit</dd></div></dl>
+          <p class="fine-print">Extraia o ZIP numa pasta local e abra <code>PREPARAR-ATHENA.cmd</code>. O menu oferece conferência de integridade, links oficiais, download de versões fixadas via WinGet e integração de extras verificados. Não formata discos nem executa instaladores. <a href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.0-source/ATHENA-Toolkit-2.0-fontes.zip">Baixar apenas fontes e guia (2.0.0)</a> · <a href="https://github.com/lorderon34/athena-toolkit/releases/download/v2.0.1-kit/ATHENA-Toolkit-2.0-preparador.zip">Preparador 2.0.1</a>.</p>
         </article>
         <article class="card release-counter" aria-labelledby="download-counter-title">
           <p class="eyebrow" id="download-counter-title">CONTADOR DE DOWNLOADS</p>
           <strong id="download-count" class="counter-number" aria-live="polite" aria-atomic="true">—</strong>
-          <p>Downloads registrados das duas edições ZIP</p>
+          <p>Downloads registrados das três edições ZIP</p>
           <p id="download-detail" class="fine-print">Consultando contagens individuais.</p><p id="download-status" class="fine-print" role="status">Consultando a estatística pública do GitHub Releases…</p>
           <button class="button secondary counter-refresh" id="download-refresh" type="button">Atualizar contador</button>
           <noscript><p class="fine-print">Ative JavaScript para consultar o contador. O ZIP continua disponível no link acima.</p></noscript>
           <p class="fine-print">Fonte: soma dos contadores oficiais dos ZIPs de preparação e fontes no GitHub Releases. Contabiliza downloads, não pessoas únicas. Não inclui cópias do repositório nem downloads diretamente dos fornecedores.</p>
         </article>
+      </div>
+    </section>
+
+    <section class="section shell" id="edicoes">
+      <div class="section-head"><p class="eyebrow">INTELLIGENT EDITION / 2.1</p><h2>Três módulos, uma distribuição pública.</h2><p>O pacote reúne o código ATHENA e ferramentas comprovadamente redistribuíveis. Os componentes sujeitos a licença própria são obtidos pelos links oficiais.</p></div>
+      <div class="feature-grid">
+        <article class="card"><span class="feature-code">CORE / DIAGNÓSTICO</span><h3>Painel inteligente</h3><p>87 ações, 20 sintomas, indicadores e cobertura por categoria, regras locais, reavaliação e relatório HTML. Nível Diagnóstico e modo offline no início.</p><span class="badge">Windows PowerShell 5.1</span></article>
+        <article class="card"><span class="feature-code">BUILDER / PREPARAÇÃO</span><h3>Planejar sua mídia</h3><p>Estimativas de referência para 16, 32, 64 e 128 GB. Catálogo de 43 componentes, importação autorizada, opções WinGet e links oficiais. Não exporta a mídia privada nem grava discos.</p><span class="badge">Sem ISO no ZIP</span></article>
+        <article class="card"><span class="feature-code">RESCUE / FONTES</span><h3>Resgate 2.1</h3><p>Código C++ próprio de recuperação, mapas de volumes, cópia verificada e identificação de perfis. WinPE e programas externos devem ser obtidos e montados legalmente; este ZIP não é inicializável.</p><span class="badge">Código-fonte, não imagem</span></article>
       </div>
     </section>
 
@@ -94,10 +103,10 @@
       <div class="feature-grid">
         <article class="card"><span class="feature-code">01 / SAÚDE</span><h3>Dashboard inteligente</h3><p>CPU, GPU, RAM, alertas de armazenamento, drivers e eventos. O diagnóstico completo gera relatórios HTML e JSON com evidências e próximas ações.</p><span class="badge">Leitura sob demanda</span></article>
         <article class="card"><span class="feature-code">02 / DADOS</span><h3>Backup inteligente</h3><p>Sugere pastas conhecidas, saves e configurações; calcula espaço, elimina sobreposições, exige seleção e confirmação. Cada arquivo copiado é conferido por SHA-256.</p><span class="badge">Destino independente</span></article>
-        <article class="card"><span class="feature-code">03 / ORIENTAÇÃO</span><h3>Assistente por sintomas</h3><p>Quatro trilhas com instruções e atalhos para investigar lentidão, falhas no boot, rede e recuperação de arquivos sem iniciar uma intervenção automática.</p><span class="badge">Decisão do operador</span></article>
+        <article class="card"><span class="feature-code">03 / ORIENTAÇÃO</span><h3>Assistente por sintomas</h3><p>Vinte trilhas com perguntas, instruções e atalhos; não iniciam correções automáticas.</p><span class="badge">Decisão do operador</span></article>
         <article class="card"><span class="feature-code">04 / OPERAÇÕES</span><h3>Progresso verificável</h3><p>Tempo real de execução, etapas e contadores somente quando conhecidos. O fim de um processo externo, mesmo com código zero, não prova que um reparo foi bem-sucedido.</p><span class="badge">Sem percentuais inventados</span></article>
         <article class="card"><span class="feature-code">05 / HISTÓRICO</span><h3>Antes e depois</h3><p>Relatórios comparáveis mostram contagens por estado, com data e categoria. Servem para acompanhar mudanças; não certificam estabilidade nem comprovam causa e efeito.</p><span class="badge">Relatórios locais</span></article>
-        <article class="card"><span class="feature-code">06 / NAVEGAÇÃO</span><h3>Iniciante ou avançado</h3><p>Sete páginas essenciais no modo iniciante. Doze páginas no avançado, que preserva todas as 73 ações. Pesquisa, favoritos e painel clássico continuam disponíveis.</p><span class="badge">Sem perder recursos</span></article>
+        <article class="card"><span class="feature-code">06 / NAVEGAÇÃO</span><h3>Iniciante ou avançado</h3><p>Sete páginas essenciais no modo iniciante. Doze páginas no avançado, que preserva todas as 87 ações. Pesquisa, favoritos e painel clássico continuam disponíveis.</p><span class="badge">Sem perder recursos</span></article>
       </div>
       <div class="note">
         <strong>Checklist pós-instalação:</strong> verifica indicadores de drivers, licença, rede, reinícios, histórico do Windows Update e sinais do AtlasOS. Atualizações online e conclusão no gerenciador precisam de verificação própria.
@@ -118,7 +127,7 @@
     </section>
 
     <section class="section shell" id="boot" aria-labelledby="boot-title">
-      <div class="section-head"><p class="eyebrow">03 / MENU DE INICIALIZAÇÃO</p><h2 id="boot-title">Nove ambientes, um pendrive.</h2><p>O menu Ventoy separa recuperação, instalação, backup, particionamento e testes. A primeira opção é a recuperação, sem instalação automática.</p></div>
+      <div class="section-head"><p class="eyebrow">03 / MENU DE INICIALIZAÇÃO</p><h2 id="boot-title">Nove ambientes na mídia integral de referência.</h2><p>O menu Ventoy de referência separa recuperação, instalação, backup, particionamento e testes. As imagens não estão no ZIP. A primeira opção é a recuperação, sem instalação automática.</p></div>
       <ol class="boot-list">
         <li><span class="boot-number">01</span><div><span class="boot-tag rescue">RECUPERAR</span><h3>ATHENA Rescue OS</h3><p>Ambiente WinPE para examinar discos, navegar, copiar dados, carregar drivers e acessar opções de recuperação.</p></div></li>
         <li><span class="boot-number">02</span><div><span class="boot-tag caution">INSTALAR</span><h3>Windows 11 Pro + preparação AtlasOS</h3><p>Instalador em português com preparação para o Atlas Manager. Exige licença válida, revisão de destino e etapas interativas posteriores.</p></div></li>
@@ -143,7 +152,7 @@
           <li><strong>Confira SHA-256.</strong> Compare os hashes dos arquivos com os valores e assinaturas publicados pelo respectivo fornecedor. Em uma mídia ATHENA já preparada, use a ação <b>Verificar o pendrive</b> para conferir o manifesto das duas partições.</li>
           <li><strong>Prepare o Ventoy.</strong> Siga o <a href="https://www.ventoy.net/en/doc_start.html" rel="noopener noreferrer">manual oficial</a>: extraia a distribuição e execute <code>Ventoy2Disk.exe</code>. Confira modelo, capacidade e disco USB escolhido antes de instalar; a instalação inicial apaga a mídia. Se a mídia já contém Ventoy, consulte a operação de atualização em vez de reformatar e preserve o backup.</li>
           <li><strong>Copie imagens compatíveis.</strong> Coloque as ISOs suportadas na partição de dados do Ventoy e teste cada opção de boot. Imagens com gravador próprio podem requerer procedimentos específicos ou USB separado. Não faça uma gravação Rufus, MemTest86 ou de outro utilitário por cima de todo o seu pendrive multiboot.</li>
-          <li><strong>Use recursos legítimos.</strong> Windows e AtlasOS têm requisitos próprios. Para construir seu próprio WinPE, utilize o Windows ADK e o complemento PE conforme a <a href="https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/download-winpe--windows-pe" rel="noopener noreferrer">documentação Microsoft</a>. O ATHENA Rescue OS personalizado e <code>INICIAR-ATHENA.cmd</code> não são oferecidos para download neste repositório.</li>
+          <li><strong>Use recursos legítimos.</strong> Windows e AtlasOS têm requisitos próprios. Para construir seu próprio WinPE, utilize o Windows ADK e o complemento PE conforme a <a href="https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/download-winpe--windows-pe" rel="noopener noreferrer">documentação Microsoft</a>. O código próprio do Rescue 2.1 acompanha o ZIP. WinPE, ISO e utilitários restritos não acompanham. O painel Windows pode ser aberto por <code>DADOS/INICIAR-ATHENA.cmd</code>.</li>
         </ol>
         <div class="hash-block"><strong>Exemplo de verificação manual no PowerShell</strong><pre><code>Get-FileHash -LiteralPath ".\arquivo.iso" -Algorithm SHA256</code></pre><p>Execute na pasta do arquivo baixado e substitua o nome pelo arquivo correto. Compare a sequência completa com o SHA-256 oficial da mesma versão. Se divergirem, não utilize o arquivo. <a href="https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/get-filehash" rel="noopener noreferrer">Documentação do comando ↗</a></p></div>
       </div>
@@ -168,7 +177,7 @@
     </section>
 
     <section class="section shell" id="interface" aria-labelledby="gallery-title">
-      <div class="section-head"><p class="eyebrow">06 / INTERFACE</p><h2 id="gallery-title">A mesma lógica, em qualquer modo.</h2><p>As capturas apresentam a interface Windows do Toolkit. Não são mockups de uma interface web nem uma demonstração executável.</p></div>
+      <div class="section-head"><p class="eyebrow">06 / INTERFACE</p><h2 id="gallery-title">A mesma lógica, em qualquer modo.</h2><p>As capturas históricas apresentam a interface Windows da edição 2.0. Não são mockups de uma interface web nem uma demonstração executável.</p></div>
       <div class="gallery">
         <figure class="screenshot-card"><a href="assets/modo-compacto.png" aria-label="Ampliar captura do modo compacto"><img loading="lazy" src="assets/modo-compacto.png" width="760" height="550" alt="Interface em resolução de 760 por 550, com navegação por ícones e os quatro cartões de sintomas."></a><figcaption><strong>Modo compacto</strong><span>Interface real em janela reduzida com navegação por ícones.</span></figcaption></figure>
         <figure class="screenshot-card"><a href="assets/historico-exemplo.png" aria-label="Ampliar captura do histórico de exemplo sintético"><img loading="lazy" src="assets/historico-exemplo.png" width="1280" height="850" alt="Relatórios antes e depois com barras por estado. A tela informa que os números são um exemplo sintético e que não houve reparo real."></a><figcaption><strong>Histórico comparativo <span class="badge small">Exemplo sintético</span></strong><span>Mostra a organização dos indicadores; não representa ganhos medidos após reparo.</span></figcaption></figure>
@@ -179,7 +188,7 @@
       <div class="section-head"><p class="eyebrow">07 / VALIDAÇÃO E LIMITES</p><h2 id="validation-title">O que foi verificado.</h2><p>Os testes são evidências de funcionamento em condições específicas, não uma certificação técnica ou garantia para qualquer computador.</p></div>
       <div class="validation-grid">
         <article class="card validation"><span class="status verified">TESTADO EM VM</span><strong>9/9</strong><h3>Ambientes de inicialização</h3><p>As nove entradas do menu foram verificadas em ambiente virtual isolado. Isso não equivale a boot físico universal, nem certifica todos os recursos de cada ambiente.</p></article>
-        <article class="card validation"><span class="status verified">TESTADO</span><strong>73</strong><h3>Ações preservadas</h3><p>Central WPF iniciada em modo de teste, navegação, pesquisa, catálogo e rotas guiadas conferidos. Nem todos os utilitários individuais foram executados.</p></article>
+        <article class="card validation"><span class="status verified">TESTADO</span><strong>87</strong><h3>Ações preservadas</h3><p>Ações catalogadas no painel, navegação e rotas guiadas testadas em modo simulado. A edição pública não fornece todos os utilitários nem certifica reparos.</p></article>
         <article class="card validation"><span class="status verified">TESTADO COM FIXTURE</span><strong>SHA-256</strong><h3>Cópia e integridade</h3><p>Cópia real de arquivos sintéticos entre discos, com hashes independentes. Cancelamento, contadores de progresso e divergências de integridade foram verificados.</p></article>
         <article class="card validation"><span class="status pending">NÃO VALIDADO INTEGRALMENTE</span><strong>AtlasOS</strong><h3>Aplicação completa</h3><p>O instalador Windows com preparação Atlas foi exercitado, mas a conclusão de todos os passos no Atlas Manager não foi validada. Requer participação do operador.</p></article>
       </div>
@@ -187,7 +196,7 @@
     </section>
 
     <section class="section shell documentation" id="documentacao" aria-labelledby="docs-title">
-      <div class="section-head"><p class="eyebrow">08 / DOCUMENTAÇÃO E PROCEDÊNCIA</p><h2 id="docs-title">Projeto independente, com transparência.</h2><p>Esta página apresenta a documentação, os recursos e evidências da revisão ATHENA Toolkit 2.0. O pacote ampliado disponibiliza os scripts, os componentes com redistribuição autorizada e suas licenças, além do preparador. ISOs e software restrito devem ser obtidos dos fabricantes. Nenhum driver pessoal, dado pessoal ou credencial é publicado.</p></div>
+      <div class="section-head"><p class="eyebrow">08 / DOCUMENTAÇÃO E PROCEDÊNCIA</p><h2 id="docs-title">Projeto independente, com transparência.</h2><p>Esta página apresenta a documentação da revisão ATHENA Toolkit 2.1 e evidências históricas da edição 2.0. O pacote ampliado disponibiliza os scripts, os componentes com redistribuição autorizada e suas licenças, além do preparador. ISOs e software restrito devem ser obtidos dos fabricantes. Nenhum driver pessoal, dado pessoal ou credencial é publicado.</p></div>
       <div class="credits-grid">
         <article class="card"><h3>Projeto de origem</h3><p>Desenvolvimento derivado do <a href="https://github.com/felipevieiraSR/pendrive-kit-tecnico" rel="noopener noreferrer">Pendrive Kit Técnico, de Felipe Saliba</a>. Consulte o repositório original e sua licença para informações de atribuição e reutilização.</p><p>ATHENA é uma adaptação independente, sem afiliação oficial com os fabricantes das ferramentas citadas.</p></article>
         <article class="card"><h3>Software de terceiros</h3><p>Windows, AtlasOS, Ventoy, utilitários e ambientes Linux têm termos e licenças próprios. A documentação não estabelece uma licença única para a coleção completa e não concede autorização de redistribuição.</p><p>Para a instalação do Windows, utilize mídia e licença legítimas. As marcas citadas pertencem a seus titulares.</p></article>
@@ -242,7 +251,7 @@
     </section>
   </main>
   <footer class="site-footer">
-    <div class="shell footer-inner"><a class="brand" href="#inicio"><img src="assets/favicon.svg" width="36" height="36" alt=""><span><strong>ATHENA</strong><small>TOOLKIT 2.0</small></span></a><p>Documentação do projeto • diagnóstico, recuperação e manutenção. <a href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório no GitHub</a>.</p><a href="#inicio">Voltar ao início ↑</a></div>
+    <div class="shell footer-inner"><a class="brand" href="#inicio"><img src="assets/favicon.svg" width="36" height="36" alt=""><span><strong>ATHENA</strong><small>TOOLKIT 2.1</small></span></a><p>Documentação do projeto • diagnóstico, recuperação e manutenção. <a href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório no GitHub</a>.</p><a href="#inicio">Voltar ao início ↑</a></div>
     <div class="shell footer-note">Página estática, sem autenticação ou rastreadores próprios. O contador consulta a API pública do GitHub apenas para exibir as estatísticas dos arquivos ZIP publicados. Operações de manutenção exigem revisão e autorização do operador.</div>
   </footer>
   <script src="assets/downloads.js" defer></script>
