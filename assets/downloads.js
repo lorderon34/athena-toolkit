@@ -13,7 +13,14 @@
   const refresh = document.getElementById("download-refresh");
   const detail = document.getElementById("download-detail");
   if (!count || !status || !size || !refresh || !detail) return;
-  const format = new Intl.NumberFormat("pt-BR");
+  const lang = (document.documentElement && document.documentElement.lang) || "pt-BR";
+  const locale = lang.startsWith("en") ? "en-US" : lang.startsWith("es") ? "es-ES" : "pt-BR";
+  const messages = {
+    "pt-BR": { loading:"Consultando a estatística pública do GitHub Releases.", checked:"Consultado no GitHub às ", local:" (hora local).", detail:"Contagens individuais indisponíveis.", unavailable:"Contador temporariamente indisponível. Os arquivos continuam disponíveis nos links das versões." },
+    "en-US": { loading:"Retrieving the public GitHub Releases statistics.", checked:"Checked on GitHub at ", local:" (local time).", detail:"Individual counts are unavailable.", unavailable:"Counter temporarily unavailable. The release links remain available." },
+    "es-ES": { loading:"Consultando las estadísticas públicas de GitHub Releases.", checked:"Consultado en GitHub a las ", local:" (hora local).", detail:"Recuentos individuales no disponibles.", unavailable:"Contador temporalmente no disponible. Los enlaces de las versiones siguen disponibles." }
+  }[locale];
+  const format = new Intl.NumberFormat(locale);
   let pending = false, lastRequest = 0;
   async function fetchAsset(spec, signal) {
     const response = await fetch(base + spec.tag, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store", credentials: "omit", signal });
@@ -26,7 +33,7 @@
   async function loadDownloads() {
     if (pending || (lastRequest && Date.now() - lastRequest < 15000)) return;
     pending = true; lastRequest = Date.now(); refresh.disabled = true;
-    status.textContent = "Consultando a estatística pública do GitHub Releases.";
+    status.textContent = messages.loading;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 12000);
     try {
@@ -37,13 +44,13 @@
       detail.textContent = "2.3: " + format.format(kit23.download_count) + " | 2.1: " + format.format(kit21.download_count) + " | 2.0.1: " + format.format(kit.download_count) + " | 2.0: " + format.format(source.download_count);
       if (Number.isFinite(kit23.size) && kit23.size >= 0) {
         const unit = kit23.size >= 1024 ** 2 ? " MiB" : " KiB";
-        size.textContent = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(kit23.size / (unit === " MiB" ? 1024 ** 2 : 1024)) + unit;
+        size.textContent = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(kit23.size / (unit === " MiB" ? 1024 ** 2 : 1024)) + unit;
       }
-      status.textContent = "Consultado no GitHub às " + new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) + " (hora local).";
+      status.textContent = messages.checked + new Date().toLocaleTimeString(locale, { hour: "2-digit", minute: "2-digit" }) + messages.local;
     } catch (_error) {
       count.textContent = "-";
-      detail.textContent = "Contagens individuais indisponíveis.";
-      status.textContent = "Contador temporariamente indisponível. Os arquivos continuam disponíveis nos links das versões.";
+      detail.textContent = messages.detail;
+      status.textContent = messages.unavailable;
     } finally {
       clearTimeout(timeout); pending = false; refresh.disabled = false;
     }

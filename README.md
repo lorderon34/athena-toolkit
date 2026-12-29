@@ -1,5 +1,9 @@
 # ATHENA Toolkit 2.3 Intelligent Technician Edition
 
+**Português (Brasil)** · [English](README.EN.md) · [Español](README.ES.md)
+
+> O site e a documentação estão disponíveis em português, inglês e espanhol. A interface do aplicativo e os arquivos do pacote continuam em português brasileiro.
+
 **Central técnica portátil para diagnóstico, manutenção e recuperação.**
 [🌐 Abrir a documentação do projeto](https://lorderon34.github.io/athena-toolkit/)
 
@@ -66,4 +70,4 @@ O projeto deriva do [Pendrive Kit Técnico, de Felipe Saliba](https://github.com
 
 ## Site estático
 
-Os arquivos index.html e assets/ formam a página de documentação PT-BR, responsiva e sem frameworks, scripts de rastreamento ou autenticação. A área de downloads consulta a API pública do GitHub. Os arquivos estão preparados para publicação via GitHub Pages na raiz deste repositório (.nojekyll).
+Os arquivos index.html e assets/ formam a página de documentação PT-BR, com versões [English](en.html) e [Español](es.html), responsiva e sem frameworks, scripts de rastreamento ou autenticação. A área de downloads consulta a API pública do GitHub. Os arquivos estão preparados para publicação via GitHub Pages na raiz deste repositório (.nojekyll).

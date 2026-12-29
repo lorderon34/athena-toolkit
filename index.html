@@ -11,6 +11,22 @@
   <link rel="canonical" href="https://lorderon34.github.io/athena-toolkit/">
   <meta property="og:title" content="ATHENA Toolkit 2.3 — Intelligent Technician Edition">
   <meta property="og:description" content="Diagnóstico, recuperação e manutenção com controle. Documentação dos recursos, menu de boot, guia de uso e limites da validação.">
+
+  <link rel="alternate" hreflang="pt-BR" href="https://lorderon34.github.io/athena-toolkit/">
+  <link rel="alternate" hreflang="en" href="https://lorderon34.github.io/athena-toolkit/en.html">
+  <link rel="alternate" hreflang="es" href="https://lorderon34.github.io/athena-toolkit/es.html">
+  <link rel="alternate" hreflang="x-default" href="https://lorderon34.github.io/athena-toolkit/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:image" content="https://lorderon34.github.io/athena-toolkit/assets/painel-23-demo.png">
+  <meta property="og:image:alt" content="Painel ATHENA Toolkit 2.3 em modo Essencial com campo de sintoma, AutoCheck e dados técnicos fictícios de exemplo.">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="850">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ATHENA Toolkit 2.3 — Intelligent Technician Edition">
+  <meta name="twitter:description" content="Diagnóstico, recuperação e manutenção com controle. Documentação dos recursos, menu de boot, guia de uso e limites da validação.">
+  <meta name="twitter:image" content="https://lorderon34.github.io/athena-toolkit/assets/painel-23-demo.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -30,6 +46,7 @@
         <a href="#validacao">Validação</a>
         <a href="#links">Links oficiais</a>
       </nav>
+      <div class="language-switch" role="group" aria-label="Idioma"><span class="language-label">Idioma</span><a href="./" hreflang="pt-BR" lang="pt-BR" aria-label="Português (Brasil)" aria-current="page">PT-BR</a><a href="en.html" hreflang="en" lang="en" aria-label="English">EN</a><a href="es.html" hreflang="es" lang="es" aria-label="Español">ES</a></div>
       <a class="header-cta" href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório <span aria-hidden="true">↗</span></a>
     </div>
   </header>
@@ -64,6 +81,7 @@
 
     <section class="section shell" id="download" aria-labelledby="download-title">
       <div class="section-head"><p class="eyebrow">DOWNLOAD / PACOTE DE PREPARAÇÃO</p><h2 id="download-title">Monte seu ATHENA Toolkit.</h2><p>Baixe o pacote ampliado com painel, scripts, documentação e preparador de componentes. O <a href="catalogo-oficial.csv">catálogo de componentes (CSV)</a> reúne 43 entradas: 3 ferramentas incluídas, 11 opções de download via WinGet e 29 links oficiais para obtenção manual. Não é uma imagem de pendrive pronta.</p></div>
+      <p class="localization-note">Somente o site e a documentação estão localizados. A interface do aplicativo e os arquivos do pacote continuam em português brasileiro.</p>
       <div class="release-grid">
         <article class="card release-info">
           <span class="status verified">INTELLIGENT TECHNICIAN EDITION • 2.3.0</span>
@@ -163,12 +181,12 @@
       </div>
       <p class="guide-intro">Já tem uma mídia ATHENA íntegra? Use os fluxos abaixo.</p>
       <div class="guide-grid">
-        <article class="card guide-card"><span class="feature-code">NO WINDOWS</span><h3>Abra a central técnica.</h3><ol><li>Conecte o pendrive e abra o volume de dados ATHENA.</li><li>Execute <code>INICIAR-ATHENA.cmd</code>.</li><li>Comece pelo dashboard ou pelo assistente. Use o modo avançado para o catálogo completo.</li><li>Salve relatórios e confira o resultado antes de aplicar mudanças.</li></ol></article>
+        <article class="card guide-card"><span class="feature-code">NO WINDOWS</span><h3>Abra a central técnica.</h3><ol><li>Conecte o pendrive e abra o volume de dados ATHENA.</li><li>Execute <code>INICIAR-ATHENA.cmd</code>.</li><li>Comece pelo dashboard ou pelo assistente. Use o modo Profissional para o catálogo completo.</li><li>Salve relatórios e confira o resultado antes de aplicar mudanças.</li></ol></article>
         <article class="card guide-card"><span class="feature-code">PELO MENU DE BOOT</span><h3>Entre sem instalar.</h3><ol><li>Abra o menu UEFI/boot do computador conforme o fabricante e escolha o dispositivo USB correto.</li><li>No Ventoy, escolha a opção 01 para recuperação.</li><li>Identifique origem e destino. O disco X: do WinPE é temporário.</li><li>Copie para outro dispositivo e valide antes do reparo ou reinstalação.</li></ol></article>
         <article class="card guide-card"><span class="feature-code">BACKUP E VERIFICAÇÃO</span><h3>Proteja antes de alterar.</h3><ol><li>Selecione apenas pastas e dados que tem autorização para copiar.</li><li>Revise o tamanho, o disco de destino e a ausência de links ou conteúdo somente na nuvem.</li><li>Confirme a operação e aguarde os hashes.</li><li>Não apague a origem se houver divergência, falha ou marcador de backup incompleto.</li></ol></article>
         <article class="card guide-card"><span class="feature-code">WINDOWS / ATLASOS</span><h3>Finalize interativamente.</h3><ol><li>Revise licença, edição, destino e backup antes da instalação.</li><li>Conclua a preparação inicial do Windows e as atualizações necessárias.</li><li>Siga o Atlas Manager, se desejar aplicar o AtlasOS. Não presuma que a imagem preparada já contém a configuração aplicada.</li><li>Confira o checklist e teste periféricos e aplicativos após reiniciar.</li></ol></article>
       </div>
-      <div class="docs-note"><strong>Atalhos do Rescue OS:</strong> F1 abre arquivos; F3 marca a origem e F4 copia para o destino; F2 lista discos; F8 abre recuperação com confirmação. F9 abre terminal, F10 editor e F11/F12 reiniciam/desligam mediante confirmação. Não use reparo como primeiro passo quando houver risco de perda de dados.</div>
+      <div class="docs-note"><strong>Atalhos do Rescue OS:</strong> Na área de trabalho, F1 abre arquivos, F2 lista discos, F5 exibe mapa de discos e F8 abre recuperação com confirmação. F9 abre o terminal e F10 o editor; F11/F12 reiniciam/desligam mediante confirmação. No gerenciador de arquivos, F3 muda de painel/destino, F4 copia ou retoma, Ctrl+F pesquisa e F9 resgata um perfil. Não faça reparo primeiro se houver risco de perda de dados.</div>
     </section>
 
     <section class="section shell" id="ferramentas" aria-labelledby="tools-title">
@@ -254,11 +272,26 @@
       <div class="note"><strong>Aplicativos comuns (opcionais):</strong> <a href="https://www.7-zip.org/download.html" rel="noopener noreferrer">7-Zip</a> · <a href="https://www.videolan.org/vlc/" rel="noopener noreferrer">VLC</a> · <a href="https://www.sumatrapdfreader.org/download-free-pdf-viewer" rel="noopener noreferrer">SumatraPDF</a> · <a href="https://www.google.com/chrome/" rel="noopener noreferrer">Chrome</a> · <a href="https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist" rel="noopener noreferrer">Visual C++ Redistributable</a> · <a href="https://dotnet.microsoft.com/pt-br/download" rel="noopener noreferrer">Runtimes .NET</a>. Instale somente as dependências necessárias e compatíveis; versões fora de suporte exigem migração ou revisão do aplicativo.</div>
       <div class="note"><strong>Uso responsável:</strong> ferramentas de benchmark e reparo não devem ser executadas em discos com suspeita de falha física antes de preservar os dados. Consulte as licenças: algumas edições gratuitas são limitadas ao uso pessoal ou não comercial. O DDU é um exemplo de software com restrições de redistribuição.</div>
     </section>
+
+    <section class="section shell" id="compartilhar" aria-labelledby="share-heading">
+      <div class="card share-card">
+        <h2 id="share-heading">Compartilhar o projeto</h2>
+        <p>O link leva a esta versão da documentação.</p>
+        <div class="share-row">
+          <label for="share-url" class="sr-only">Copiar link</label>
+          <input id="share-url" type="url" value="https://lorderon34.github.io/athena-toolkit/" readonly spellcheck="false">
+          <button id="copy-link" class="button primary" type="button" hidden>Copiar link</button>
+          <button id="native-share" class="button secondary" type="button" hidden>Compartilhar</button>
+        </div>
+        <p id="share-status" role="status" aria-live="polite" class="fine-print"></p>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner"><a class="brand" href="#inicio"><img src="assets/favicon.svg" width="36" height="36" alt=""><span><strong>ATHENA</strong><small>TOOLKIT 2.3</small></span></a><p>Documentação do projeto • diagnóstico, recuperação e manutenção. <a href="https://github.com/lorderon34/athena-toolkit" rel="noopener noreferrer">Repositório no GitHub</a>.</p><a href="#inicio">Voltar ao início ↑</a></div>
     <div class="shell footer-note">Página estática, sem autenticação ou rastreadores próprios. O contador consulta a API pública do GitHub apenas para exibir as estatísticas dos arquivos ZIP publicados. Operações de manutenção exigem revisão e autorização do operador.</div>
   </footer>
   <script src="assets/downloads.js" defer></script>
+  <script src="assets/share.js" defer></script>
 </body>
 </html>
